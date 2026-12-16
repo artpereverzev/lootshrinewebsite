@@ -865,7 +865,12 @@ body::after {
   border-color: rgba(255,215,0,0.3);
 }
 .class-row.active { border-color: var(--gold); }
-.class-row:hover { transform: translateX(4px); }
+@media (hover: hover) and (pointer: fine) {
+  .class-row:hover { transform: translateX(4px); }
+}
+@media (max-width: 400px) {
+  .class-row { gap: 8px; padding: 12px 10px; }
+}
 .class-row__portrait {
   width: 52px; height: 52px;
   border: 2px solid rgba(255,215,0,0.18);
@@ -887,7 +892,7 @@ body::after {
   font-size: 22px;
   background: linear-gradient(135deg, var(--bg-card), var(--bg-hover));
 }
-.class-row__info { flex: 1; min-width: 0; }
+.class-row__info { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .class-row__name {
   font-family: var(--font-pixel);
   font-size: 7px;
@@ -1397,7 +1402,6 @@ body::after {
   .about__nav--prev { left: 0; }
   .about__nav--next { right: 0; }
   .classes__layout { grid-template-columns: 1fr; }
-  .classes__visual { min-height: 400px; }
   .triple__grid { grid-template-columns: 1fr; }
   .footer__inner { flex-direction: column; text-align: center; }
   .footer__links { justify-content: center; }
@@ -1449,7 +1453,24 @@ body::after {
   min-height: 520px;
 }
 @media (max-width: 800px) {
-  .classes__visual { position: relative; top: auto; height: auto; min-height: 420px; }
+  .classes__visual {
+    position: relative;
+    top: auto;
+    margin-inline: auto;
+    width: min(100%, 400px);
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 2 / 3;
+  }
+}
+@media (min-width: 801px) and (max-height: 647px) {
+  .classes__visual {
+    top: 76px;
+    min-height: 0;
+    height: calc(100vh - 92px);
+    height: calc(100dvh - 92px);
+  }
+  .classes__visual-slide img { object-fit: contain; }
 }
 
 /* Kalzania (DLC 1) */
