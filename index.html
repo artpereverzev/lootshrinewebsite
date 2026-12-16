@@ -252,6 +252,8 @@
   ]
 }
 </script>
+  <link rel="stylesheet" href="release-183.css">
+  <script defer src="release-183.js"></script>
 </head>
 
 <body>
@@ -830,8 +832,8 @@
       </div>
       <div class="reveal reveal-delay-2" style="height:100%">
         <div class="classes__visual" id="classesVisual">
-          <div class="classes__visual-slide active"><img src="intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='knight_portrait.jpg'"></div>
-          <div class="classes__visual-slide"><img src="intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='rogue_portrait.jpg'"></div>
+          <div class="classes__visual-slide active"><img loading="lazy" src="intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='knight_portrait.jpg'"></div>
+          <div class="classes__visual-slide"><img loading="lazy" src="intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='rogue_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="intro_mage.jpg" alt="Mage" decoding="async" onerror="this.src='mage_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="intro_paladin.jpg" alt="Paladin" decoding="async" onerror="this.src='paladin_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="intro_vampire.jpg" alt="Vampire" decoding="async" onerror="this.src='vampire_portrait.jpg'"></div>
@@ -902,7 +904,7 @@
 
     <div class="eternal__grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="beyond_the_origin.jpg" alt="LootShrine Beyond the Origin — floors 101 to 120, puzzle-based encounters"
+        <img loading="lazy" src="beyond_the_origin.jpg" alt="A lone hero before the split gate beyond floor 100"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">FLOORS 101&ndash;120</div>
@@ -969,72 +971,26 @@
 <!-- THE AUTHOR'S WORD -->
 <section class="eternal section" id="words">
   <div class="container">
-
     <div class="eternal__hero">
-      <span class="tag reveal">// THE META LAYER</span>
-      <h2 class="section-title reveal reveal-delay-1">THE AUTHOR&rsquo;S WORD</h2>
-      <p class="eternal__lead reveal reveal-delay-2">
-        A permanent meta system that carries across every future run. Compose your <em>Word</em> from Fragments found in Word Chests &mdash; the first drops from the floor 10 boss &mdash; with <strong>sockets, Ink, and real build decisions</strong>.
-      </p>
+      <span class="tag">// 126 FRAGMENTS</span>
+      <h2 class="section-title">WORD ARTIFACT</h2>
+      <p class="eternal__lead">Assemble a Word that follows you from run to run. Fit Fragments into your book and spend Ink to activate them. A companion Clause calls an ally into battle.</p>
     </div>
-
     <div class="eternal__grid">
-      <div class="eternal__image reveal reveal-delay-2">
-        <img src="authors_word.jpg" alt="LootShrine The Author's Word — 49 Fragments, three kinds, composed into a permanent meta"
-             onerror="this.parentElement.style.display='none'">
-        <div class="eternal__image-vignette"></div>
-        <div class="eternal__image-tag">49 FRAGMENTS</div>
+      <div class="pet-strip">
+        <figure><img src="art/183/devoured_sun.jpg" alt="" width="140" height="140" loading="lazy"><span>Varkhos</span></figure>
+        <figure><img src="art/183/last_gate.jpg" alt="" width="140" height="140" loading="lazy"><span>Ordan</span></figure>
+        <figure><img src="art/183/borrowed_dawn.jpg" alt="" width="140" height="140" loading="lazy"><span>Seraphel</span></figure>
+        <figure><img src="art/183/riven_sky.jpg" alt="" width="140" height="140" loading="lazy"><span>Kharuun</span></figure>
+        <figure><img src="art/183/hanging_vale.jpg" alt="" width="140" height="140" loading="lazy"><span>Tarnok</span></figure>
+        <figure><img src="art/183/returning_rain.jpg" alt="" width="140" height="140" loading="lazy"><span>Saelis</span></figure>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
-          <h3>GLYPHS &mdash; RAW STATLINES</h3>
-          <p>
-            Attack, Max HP, crit, defense, gold find, lifesteal, thorns. Straight, honest stat gains
-            that stack the way you&rsquo;d expect.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>VERBS &mdash; TRIGGERED RULES</h3>
-          <p>
-            Rules that fire mid-combat. Silence the enemy on turn one, delete a target outright,
-            cheat death once per run, auto-win a whole floor. Every Verb rewrites how a battle plays.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>CLAUSES &mdash; GRAFTED ABILITIES</h3>
-          <p>
-            Abilities lifted from other heroes and slotted into <em>yours</em>. Run the Monk&rsquo;s
-            combo on a Knight. Summon a companion as a Mage. Class boundaries stop being walls.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>SOCKETS COST INK</h3>
-          <p>
-            Sockets are limited and every Fragment costs Ink, so your Word is a real build decision.
-            Merge duplicates to raise a Fragment&rsquo;s tier, or salvage them for Souls. More sockets,
-            deeper Ink, and rarer drops are earned in the Soul Forge&rsquo;s new <strong>Words</strong> tab.
-          </p>
-        </div>
+      <div class="eternal__content">
+        <div class="eternal__chunk"><h3>A RARE CLAUSE</h3><p>Use 10 Parchment Scraps, a Clause Form and a Rare Blank Page. Pay 300 Souls or 200 Souls plus 20 Ancient Coins. The press favors a missing design.</p></div>
+        <div class="eternal__chunk"><h3>SIX NEW COMPANIONS</h3><p>Six new companions join the fight. Hunt Fabled foes and Champions for the Clauses that summon three Divine companions. Only Champions can drop the Clauses for three Unwritten Titans.</p></div>
+        <div class="release-links"><a href="codex/index.html#scriptorium">EXPLORE THE CODEX &rarr;</a></div>
       </div>
     </div>
-
-    <div class="eternal__pills reveal reveal-delay-4">
-      <div class="pill">49 FRAGMENTS</div>
-      <div class="pill">GLYPHS &middot; VERBS &middot; CLAUSES</div>
-      <div class="pill">PERMANENT META</div>
-      <div class="pill">MERGE OR SALVAGE</div>
-      <div class="pill">SOUL FORGE UPGRADES</div>
-      <div class="pill">FREE (BASE GAME)</div>
-    </div>
-
-    <p class="eternal__outro reveal reveal-delay-5">
-      SOMETHING WROTE THE TOWER. NOW YOU CAN WRITE YOUR OWN.
-    </p>
-
   </div>
 </section>
 
@@ -1048,21 +1004,23 @@
       <span class="tag reveal">// THE ENDLESS MODE</span>
       <h2 class="section-title reveal reveal-delay-1">ETERNAL CLIMB</h2>
       <p class="eternal__lead reveal reveal-delay-2">
-        An endless, escalating descent where <em>you</em> choose how hard your own run gets.
-        No floor 100 finish line &mdash; only how far you can push before the dungeon finally wins.
+        An endless climb where you choose which curses to carry.
+
       </p>
     </div>
 
-    <div class="eternal__grid">
+    <div class="climb-grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
+        <img loading="lazy" src="eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">UNLOCKED AT FLOOR 20</div>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
+      <div class="climb-intro">
+        <div class="eternal__chunk"><h3>25 WARDENS</h3><p>Every tenth floor belongs to a Warden. Read the warning, answer its signature move and watch for a second phase. After floor 250 the Wardens return Ascended.</p></div>
+        <div class="eternal__chunk"><h3>12 OATHS</h3><p>Try 12 Oaths in the Eternal Climb. Would you give up shields to make every enemy take 25% more damage? That’s the Oath of Glass.</p></div>
+      </div>
+      <div class="eternal__chunk">
           <h3>YOU SET THE STAKES</h3>
           <p>
             Every two floors the shrine offers you three curses &mdash; <strong>Enraged</strong>,
@@ -1071,8 +1029,7 @@
             from then on. <strong>Curses stack.</strong>
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>RISK = REWARD</h3>
           <p>
             Each run pays out <strong>Ancient Coins</strong>, the mode&rsquo;s own currency,
@@ -1081,18 +1038,7 @@
             no correct answer, just how much pressure you&rsquo;ll carry.
           </p>
         </div>
-
-        <div class="eternal__chunk">
-          <h3>TEN WARDENS, SHUFFLED</h3>
-          <p>
-            Every tenth floor pits you against one of ten unique two-phase Wardens &mdash;
-            <strong>Khoros the Ouroboros Warden</strong>, <strong>Mavros the Veil-Stitcher</strong>,
-            <strong>Selene the Lantern of Names</strong>, <strong>the Eye Beyond the Climb</strong>,
-            and six more. The order shuffles each run, so no two climbs feel the same.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>CLIMB FOR THE LEADERBOARDS</h3>
           <p>
             Best Eternal depth and lifetime Ancient Coins both feed dedicated Game Center
@@ -1101,14 +1047,12 @@
             meta-progression tab to make the next climb a little stronger.
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>ECHOES &amp; FREE WARDEN CHESTS</h3>
           <p>
             Pick an <strong>Echo</strong> &mdash; another player&rsquo;s hero &mdash; to climb at your side. Floors hold 2&ndash;4 battles, enemies drop loot, and every Warden leaves three free chests: <strong>Divine, Word and Coin</strong>. Six Word Fragments are found only up here.
           </p>
         </div>
-      </div>
     </div>
 
     <div class="eternal__pills reveal reveal-delay-4">
@@ -1116,7 +1060,7 @@
       <div class="pill">NO FLOOR CAP</div>
       <div class="pill">STACKING CURSES</div>
       <div class="pill">ANCIENT COINS</div>
-      <div class="pill">10 UNIQUE WARDENS</div>
+      <div class="pill">25 WARDENS</div>
       <div class="pill">META PROGRESSION</div>
       <div class="pill">LEADERBOARDS</div>
     </div>
@@ -1173,11 +1117,11 @@
 
     <div class="mm__motion">
       <figure class="mm__clip mm__clip--camp reveal reveal-delay-1">
-        <video data-src="morrowmarch/loop_camp_night.mp4" poster="morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="THE CAMP BY NIGHT"></video>
+        <video data-src="morrowmarch/loop_camp_night.mp4" data-poster="morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="THE CAMP BY NIGHT"></video>
         <figcaption>THE CAMP BY NIGHT</figcaption>
       </figure>
       <figure class="mm__clip mm__clip--battle reveal reveal-delay-2">
-        <video data-src="morrowmarch/loop_battle_day.mp4" poster="morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="A FIGHT ON A TITAN&rsquo;S BACK"></video>
+        <video data-src="morrowmarch/loop_battle_day.mp4" data-poster="morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="A FIGHT ON A TITAN&rsquo;S BACK"></video>
         <figcaption>A FIGHT ON A TITAN&rsquo;S BACK</figcaption>
       </figure>
     </div>
@@ -1483,7 +1427,7 @@
       <div class="shorts__stage">
         <div class="shorts__player" id="shortsPlayer">
           <button class="shorts__poster" type="button" aria-label="PLAY: FLOOR 1 TO 100 IN 40 SECONDS">
-            <img src="shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
+            <img loading="lazy" src="shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
             <span class="video-play-btn"></span>
           </button>
         </div>
@@ -1562,36 +1506,36 @@
         <p class="feature-tile__desc">Up to 6 enemies in front/back rows. Front row falls, back row promotes. Target priority matters.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">SET BONUSES</h3>
-        <p class="feature-tile__desc">Collect matching items to activate set bonuses. Each set rewards a different playstyle with unique effects.</p>
+        <h3 class="feature-tile__title">120 SETS</h3>
+        <p class="feature-tile__desc">Match pieces to stack their bonuses. Each hero has four sets of their own, and 12 universal sets can drop for anyone.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">SKILL TREES</h3>
-        <p class="feature-tile__desc">Unlock nodes each run, reset on death. Class-specific trees define your combat style each attempt.</p>
+        <h3 class="feature-tile__title">CLASS MASTERY</h3>
+        <p class="feature-tile__desc">Take your favorite hero to Mastery IV and V to earn new perks, a nameplate, a frame and a title.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
-        <h3 class="feature-tile__title">DIVINE ITEMS</h3>
-        <p class="feature-tile__desc">Ultra-rare boss-only divine loot with unique mechanics that break the rules. Cannot be sacrificed &mdash; only equipped.</p>
+        <h3 class="feature-tile__title">UNWRITTEN GEAR</h3>
+        <p class="feature-tile__desc">Each Champion can drop a signature piece of Unwritten gear, a rarity above Divine. Take it to the Forge to empower it.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-6">
         <h3 class="feature-tile__title">MERCHANT SYSTEM</h3>
         <p class="feature-tile__desc">The Shadow Peddler follows you through the tower, leveling up across runs with quests and rare artifacts.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-1">
-        <h3 class="feature-tile__title">ITEM MERGING</h3>
-        <p class="feature-tile__desc">Merge two same-rarity items to create a higher tier. Climb from Common all the way through Uncommon, Rare, Epic, Legendary, Mythic, Cosmic, and Heavenly. Only Divine, Cursed, and Set items cannot be merged.</p>
+        <h3 class="feature-tile__title">ARMORY STASH</h3>
+        <p class="feature-tile__desc">Expand your Stash to 84 slots across three tabs. Bulk sales affect only the tab you have open.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-2">
-        <h3 class="feature-tile__title">160+ ACHIEVEMENTS</h3>
-        <p class="feature-tile__desc">Full Game Center integration with achievements across progression, combat, collection, and hidden milestones.</p>
+        <h3 class="feature-tile__title">419 ACHIEVEMENTS</h3>
+        <p class="feature-tile__desc">Earn points for your first Unwritten inscription, new companions and milestones in the Eternal Climb.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">GHOST CHALLENGES</h3>
-        <p class="feature-tile__desc">Challenge friends with shareable run codes. Race ghost runs and compare your builds head-to-head. The winner earns bonus souls for meta progression.</p>
+        <h3 class="feature-tile__title">COMMUNITY BUILDS</h3>
+        <p class="feature-tile__desc">Browse Community Builds in Rivals and vote for your favorites. New leaderboards track hunts and inscriptions.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">73+ LEADERBOARDS</h3>
-        <p class="feature-tile__desc">Global and per-class Game Center leaderboards. Race for the highest floor, most enemies slain, fastest runs and more.</p>
+        <h3 class="feature-tile__title">LEADERBOARDS</h3>
+        <p class="feature-tile__desc">Compare Hunt scores across classes or with Game Center friends. Track Words inscribed and Unwritten gear collected on separate boards.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
         <h3 class="feature-tile__title">ECHOES</h3>

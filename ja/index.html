@@ -253,6 +253,8 @@
   ]
 }
 </script>
+  <link rel="stylesheet" href="../release-183.css">
+  <script defer src="../release-183.js"></script>
 </head>
 
 <body>
@@ -831,8 +833,8 @@
       </div>
       <div class="reveal reveal-delay-2" style="height:100%">
         <div class="classes__visual" id="classesVisual">
-          <div class="classes__visual-slide active"><img src="../intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='../knight_portrait.jpg'"></div>
-          <div class="classes__visual-slide"><img src="../intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='../rogue_portrait.jpg'"></div>
+          <div class="classes__visual-slide active"><img loading="lazy" src="../intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='../knight_portrait.jpg'"></div>
+          <div class="classes__visual-slide"><img loading="lazy" src="../intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='../rogue_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_mage.jpg" alt="Mage" decoding="async" onerror="this.src='../mage_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_paladin.jpg" alt="Paladin" decoding="async" onerror="this.src='../paladin_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_vampire.jpg" alt="Vampire" decoding="async" onerror="this.src='../vampire_portrait.jpg'"></div>
@@ -903,7 +905,7 @@
 
     <div class="eternal__grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="../beyond_the_origin.jpg" alt="LootShrine Beyond the Origin — floors 101 to 120, puzzle-based encounters"
+        <img loading="lazy" src="../beyond_the_origin.jpg" alt="A lone hero before the split gate beyond floor 100"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">101&ndash;120 階</div>
@@ -969,72 +971,26 @@
 <!-- THE AUTHOR'S WORD -->
 <section class="eternal section" id="words">
   <div class="container">
-
     <div class="eternal__hero">
-      <span class="tag reveal">// メタレイヤー</span>
-      <h2 class="section-title reveal reveal-delay-1">作者の言葉</h2>
-      <p class="eternal__lead reveal reveal-delay-2">
-        以降のすべてのランに引き継がれる永続メタシステム。言葉の宝箱から得た断片で自分の<em>言葉</em>を編みます&mdash;最初の宝箱は10階のボスが落とします&mdash;<strong>ソケット、インク、そして本物のビルド判断</strong>。
-      </p>
+      <span class="tag">// 断片126種</span>
+      <h2 class="section-title">言葉のアーティファクト</h2>
+      <p class="eternal__lead">冒険を重ねても残る言葉を作りましょう。本のスロットに断片をはめ、インクを使って効果を発動します。特別な節を使うと、仲間が戦闘に加わります。</p>
     </div>
-
     <div class="eternal__grid">
-      <div class="eternal__image reveal reveal-delay-2">
-        <img src="../authors_word.jpg" alt="LootShrine The Author's Word — 49 Fragments, three kinds, composed into a permanent meta"
-             onerror="this.parentElement.style.display='none'">
-        <div class="eternal__image-vignette"></div>
-        <div class="eternal__image-tag">49 の断片</div>
+      <div class="pet-strip">
+        <figure><img src="../art/183/devoured_sun.jpg" alt="" width="140" height="140" loading="lazy"><span>Varkhos</span></figure>
+        <figure><img src="../art/183/last_gate.jpg" alt="" width="140" height="140" loading="lazy"><span>Ordan</span></figure>
+        <figure><img src="../art/183/borrowed_dawn.jpg" alt="" width="140" height="140" loading="lazy"><span>Seraphel</span></figure>
+        <figure><img src="../art/183/riven_sky.jpg" alt="" width="140" height="140" loading="lazy"><span>Kharuun</span></figure>
+        <figure><img src="../art/183/hanging_vale.jpg" alt="" width="140" height="140" loading="lazy"><span>Tarnok</span></figure>
+        <figure><img src="../art/183/returning_rain.jpg" alt="" width="140" height="140" loading="lazy"><span>Saelis</span></figure>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
-          <h3>グリフ &mdash; 純粋なステータス</h3>
-          <p>
-            攻撃力、最大 HP、クリティカル、防御、ゴールド獲得、ライフスティール、ソーン。
-            想像どおりに積み上がる、素直で正直なステータス上昇。
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>動詞 &mdash; 発動するルール</h3>
-          <p>
-            戦闘中に発動するルール。初回ターンに敵を沈黙させ、対象を丸ごと消し去り、
-            ランに一度だけ死を欺き、フロアを丸ごと自動突破する。動詞のひとつひとつが戦いの流れを書き換えます。
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>節 &mdash; 移植された能力</h3>
-          <p>
-            他の英雄の能力を取り出して<em>あなたの</em>英雄に組み込みます。ナイトでモンクのコンボを回し、
-            メイジで仲間を召喚する。クラスの境界はもう壁ではありません。
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>ソケットにはインクが要る</h3>
-          <p>
-            ソケットは限られ、断片ごとにインクを消費するため、あなたの「言葉」は本物のビルド判断になります。
-            重複した断片は統合して階位を上げるか、分解して魂に変えましょう。ソケットの追加、インクの拡張、
-            レア断片の出現率は、ソウルフォージの新しい<strong>言葉</strong>タブで強化できます。
-          </p>
-        </div>
+      <div class="eternal__content">
+        <div class="eternal__chunk"><h3>レアの節</h3><p>羊皮紙の切れ端10枚、節の型、レアの白紙の頁を用意します。費用は魂300、または魂200と古代コイン20枚。未入手の断片が優先されます。</p></div>
+        <div class="eternal__chunk"><h3>新たな仲間6体</h3><p>新たに6体の仲間が参戦。ディバインの仲間3体を呼ぶ節は、伝説のユニークや勇士から入手できます。未記の巨神3体を呼ぶ節を落とすのは勇士だけです。</p></div>
+        <div class="release-links"><a href="../codex/index.html#scriptorium">図鑑 (EN) &rarr;</a></div>
       </div>
     </div>
-
-    <div class="eternal__pills reveal reveal-delay-4">
-      <div class="pill">49 の断片</div>
-      <div class="pill">グリフ &middot; 動詞 &middot; 節</div>
-      <div class="pill">永続メタ</div>
-      <div class="pill">統合か分解か</div>
-      <div class="pill">ソウルフォージの強化</div>
-      <div class="pill">無料（ベースゲーム）</div>
-    </div>
-
-    <p class="eternal__outro reveal reveal-delay-5">
-      何かがこの塔を書いた。今度はあなたが書く番だ。
-    </p>
-
   </div>
 </section>
 
@@ -1053,16 +1009,18 @@
       </p>
     </div>
 
-    <div class="eternal__grid">
+    <div class="climb-grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="../eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
+        <img loading="lazy" src="../eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">20 階で解放</div>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
+      <div class="climb-intro">
+        <div class="eternal__chunk"><h3>守護者25体</h3><p>10階ごとに守護者が待ち受けます。予兆を読み、固有技に対処して第2形態に備えましょう。250階を超えると、守護者が昇華して再登場します。</p></div>
+        <div class="eternal__chunk"><h3>誓い12種</h3><p>「永遠の登攀」に12の誓いが登場。「硝子の誓い」を立てると、シールドを得られなくなる代わりに、すべての敵が受けるダメージが25%増加します。</p></div>
+      </div>
+      <div class="eternal__chunk">
           <h3>賭け金はあなたが決める</h3>
           <p>
             2 フロアごとに祭壇が 3 つの呪いを提示します &mdash; <strong>激昂</strong>、
@@ -1071,8 +1029,7 @@
             <strong>呪いは重なります。</strong>
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>リスク = リワード</h3>
           <p>
             各ランではこのモード専用通貨<strong>古の硬貨</strong>が支払われ、どこまで深く登ったか
@@ -1081,18 +1038,7 @@
             正解はなく、どれだけ重圧を背負えるかだけです。
           </p>
         </div>
-
-        <div class="eternal__chunk">
-          <h3>10 体の守護者、順不同</h3>
-          <p>
-            10 フロアごとに、2 段階を持つ 10 体の固有の守護者のいずれかと対峙します &mdash;
-            <strong>ウロボロスの番人コロス</strong>、<strong>帳を縫う者マヴロス</strong>、
-            <strong>名の灯セレネ</strong>、<strong>登攀の先の眼</strong>、そしてあと 6 体。
-            順序はランごとにシャッフルされるため、同じ登攀は二度とありません。
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>リーダーボードのために登れ</h3>
           <p>
             エターナルクライムの最高到達度と累計の古の硬貨は、それぞれ専用の Game Center
@@ -1101,14 +1047,12 @@
             次の登攀を少しだけ強くしましょう。
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>エコーと守護者の無料宝箱</h3>
           <p>
             <strong>エコー</strong>&mdash;他のプレイヤーの英雄&mdash;を選んで、隣で共に登りましょう。各フロアは2&ndash;4戦、敵は戦利品を落とし、すべての守護者が無料の宝箱を3つ残します：<strong>神聖の宝箱・言葉の宝箱・コインの宝箱</strong>。6つの言葉の断片はここでしか手に入りません。
           </p>
         </div>
-      </div>
     </div>
 
     <div class="eternal__pills reveal reveal-delay-4">
@@ -1116,7 +1060,7 @@
       <div class="pill">フロア上限なし</div>
       <div class="pill">重なる呪い</div>
       <div class="pill">古の硬貨</div>
-      <div class="pill">固有の守護者 10 体</div>
+      <div class="pill">守護者25体</div>
       <div class="pill">メタ進行</div>
       <div class="pill">リーダーボード</div>
     </div>
@@ -1173,11 +1117,11 @@
 
     <div class="mm__motion">
       <figure class="mm__clip mm__clip--camp reveal reveal-delay-1">
-        <video data-src="../morrowmarch/loop_camp_night.mp4" poster="../morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="夜のキャンプ"></video>
+        <video data-src="../morrowmarch/loop_camp_night.mp4" data-poster="../morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="夜のキャンプ"></video>
         <figcaption>夜のキャンプ</figcaption>
       </figure>
       <figure class="mm__clip mm__clip--battle reveal reveal-delay-2">
-        <video data-src="../morrowmarch/loop_battle_day.mp4" poster="../morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="巨獣の背での戦い"></video>
+        <video data-src="../morrowmarch/loop_battle_day.mp4" data-poster="../morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="巨獣の背での戦い"></video>
         <figcaption>巨獣の背での戦い</figcaption>
       </figure>
     </div>
@@ -1483,7 +1427,7 @@
       <div class="shorts__stage">
         <div class="shorts__player" id="shortsPlayer">
           <button class="shorts__poster" type="button" aria-label="再生: 40秒で1階から100階へ">
-            <img src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
+            <img loading="lazy" src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
             <span class="video-play-btn"></span>
           </button>
         </div>
@@ -1562,36 +1506,36 @@
         <p class="feature-tile__desc">前列・後列に最大 6 体。前列が倒れると後列が繰り上がります。狙う順番が重要です。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">セットボーナス</h3>
-        <p class="feature-tile__desc">対応するアイテムを揃えてセットボーナスを発動。セットごとに異なるプレイスタイルへ固有効果で応えます。</p>
+        <h3 class="feature-tile__title">装備セット120種</h3>
+        <p class="feature-tile__desc">同じセットの装備を集めるとボーナスが重なります。各ヒーローに専用セットが4種、全員共通のセットが12種あります。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">スキルツリー</h3>
-        <p class="feature-tile__desc">ランごとにノードを解放し、死亡でリセット。クラス固有のツリーが挑戦ごとの戦い方を決めます。</p>
+        <h3 class="feature-tile__title">クラス熟練度</h3>
+        <p class="feature-tile__desc">熟練度IVとVで新たな特典、ネームプレート、フレーム、称号を獲得できます。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
-        <h3 class="feature-tile__title">神性アイテム</h3>
-        <p class="feature-tile__desc">ボスからのみ得られる超レアな神性戦利品。ルールを破る固有メカニクス。供物にはできず &mdash; 装備のみ。</p>
+        <h3 class="feature-tile__title">未記の装備</h3>
+        <p class="feature-tile__desc">勇士を倒すと、その勇士だけが持つ装備が手に入ることがあります。レア度はディバインを超える「未記」。鍛冶場でさらに強化できます。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-6">
         <h3 class="feature-tile__title">商人システム</h3>
         <p class="feature-tile__desc">影の行商人が塔を通してついてきて、クエストとレアな遺物でランをまたいで成長します。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-1">
-        <h3 class="feature-tile__title">アイテム統合</h3>
-        <p class="feature-tile__desc">同じレアリティのアイテム 2 つを統合して上位ティアへ。コモンからアンコモン、レア、エピック、レジェンダリー、ミシック、コズミック、天上まで。統合できないのは神性・呪詛・セットのみ。</p>
+        <h3 class="feature-tile__title">武器庫の保管箱</h3>
+        <p class="feature-tile__desc">3つのタブで最大84枠まで拡張。一括売却の対象は開いているタブだけです。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-2">
-        <h3 class="feature-tile__title">160+ 実績</h3>
-        <p class="feature-tile__desc">進行・戦闘・収集・隠しマイルストーンにわたる実績と、完全な Game Center 連携。</p>
+        <h3 class="feature-tile__title">実績419種</h3>
+        <p class="feature-tile__desc">初めて刻む未記の言葉、新たな仲間、永遠の登攀での記録でポイントを獲得。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">ゴーストチャレンジ</h3>
-        <p class="feature-tile__desc">共有できるランコードでフレンドに挑戦。ゴーストランと競い、ビルドを真正面から比べます。勝者はメタ進行用のボーナス魂を獲得。</p>
+        <h3 class="feature-tile__title">みんなのビルド</h3>
+        <p class="feature-tile__desc">「好敵手」の「みんなのビルド」で他のプレイヤーの構成を見て、お気に入りに投票できます。狩りの討伐数や言葉を刻んだ回数を競うランキングも登場。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">73+ リーダーボード</h3>
-        <p class="feature-tile__desc">グローバルとクラス別の Game Center リーダーボード。到達フロア、撃破数、最速クリアなどを競えます。</p>
+        <h3 class="feature-tile__title">ランキング</h3>
+        <p class="feature-tile__desc">クラス別、またはGame Centerの友達と狩りの記録を競いましょう。刻んだ言葉と集めた未記の装備にも個別のランキングがあります。</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
         <h3 class="feature-tile__title">エコー</h3>

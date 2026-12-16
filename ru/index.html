@@ -253,6 +253,8 @@
   ]
 }
 </script>
+  <link rel="stylesheet" href="../release-183.css">
+  <script defer src="../release-183.js"></script>
 </head>
 
 <body>
@@ -831,8 +833,8 @@
       </div>
       <div class="reveal reveal-delay-2" style="height:100%">
         <div class="classes__visual" id="classesVisual">
-          <div class="classes__visual-slide active"><img src="../intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='../knight_portrait.jpg'"></div>
-          <div class="classes__visual-slide"><img src="../intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='../rogue_portrait.jpg'"></div>
+          <div class="classes__visual-slide active"><img loading="lazy" src="../intro_knight.jpg" alt="Knight" decoding="async" onerror="this.src='../knight_portrait.jpg'"></div>
+          <div class="classes__visual-slide"><img loading="lazy" src="../intro_rogue.jpg" alt="Rogue" decoding="async" onerror="this.src='../rogue_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_mage.jpg" alt="Mage" decoding="async" onerror="this.src='../mage_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_paladin.jpg" alt="Paladin" decoding="async" onerror="this.src='../paladin_portrait.jpg'"></div>
           <div class="classes__visual-slide"><img data-src="../intro_vampire.jpg" alt="Vampire" decoding="async" onerror="this.src='../vampire_portrait.jpg'"></div>
@@ -903,7 +905,7 @@
 
     <div class="eternal__grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="../beyond_the_origin.jpg" alt="LootShrine Beyond the Origin — floors 101 to 120, puzzle-based encounters"
+        <img loading="lazy" src="../beyond_the_origin.jpg" alt="A lone hero before the split gate beyond floor 100"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">ЭТАЖИ 101&ndash;120</div>
@@ -970,74 +972,26 @@
 <!-- THE AUTHOR'S WORD -->
 <section class="eternal section" id="words">
   <div class="container">
-
     <div class="eternal__hero">
-      <span class="tag reveal">// МЕТА-СЛОЙ</span>
-      <h2 class="section-title reveal reveal-delay-1">СЛОВО АВТОРА</h2>
-      <p class="eternal__lead reveal reveal-delay-2">
-        Постоянная мета-система, которая переносится во все будущие забеги. Составляйте своё <em>Слово</em> из Фрагментов из Сундуков Слова &mdash; первый выпадает уже с босса 10-го этажа, &mdash; <strong>слоты, Чернила и настоящие решения по билду</strong>.
-      </p>
+      <span class="tag">// 126 ФРАГМЕНТОВ</span>
+      <h2 class="section-title">АРТЕФАКТ СЛОВА</h2>
+      <p class="eternal__lead">Соберите Слово, которое останется с вами в следующих забегах. Вставляйте фрагменты в книгу и тратьте чернила на их активацию. Особые фразы призывают спутников.</p>
     </div>
-
     <div class="eternal__grid">
-      <div class="eternal__image reveal reveal-delay-2">
-        <img src="../authors_word.jpg" alt="LootShrine The Author's Word — 49 Fragments, three kinds, composed into a permanent meta"
-             onerror="this.parentElement.style.display='none'">
-        <div class="eternal__image-vignette"></div>
-        <div class="eternal__image-tag">49 ФРАГМЕНТОВ</div>
+      <div class="pet-strip">
+        <figure><img src="../art/183/devoured_sun.jpg" alt="" width="140" height="140" loading="lazy"><span>Varkhos</span></figure>
+        <figure><img src="../art/183/last_gate.jpg" alt="" width="140" height="140" loading="lazy"><span>Ordan</span></figure>
+        <figure><img src="../art/183/borrowed_dawn.jpg" alt="" width="140" height="140" loading="lazy"><span>Seraphel</span></figure>
+        <figure><img src="../art/183/riven_sky.jpg" alt="" width="140" height="140" loading="lazy"><span>Kharuun</span></figure>
+        <figure><img src="../art/183/hanging_vale.jpg" alt="" width="140" height="140" loading="lazy"><span>Tarnok</span></figure>
+        <figure><img src="../art/183/returning_rain.jpg" alt="" width="140" height="140" loading="lazy"><span>Saelis</span></figure>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
-          <h3>ГЛИФЫ — ЧИСТЫЕ ХАРАКТЕРИСТИКИ</h3>
-          <p>
-            Атака, макс. HP, крит, защита, поиск золота, вампиризм, шипы. Прямой честный прирост
-            характеристик, который складывается ровно так, как вы ожидаете.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>ГЛАГОЛЫ — СРАБАТЫВАЮЩИЕ ПРАВИЛА</h3>
-          <p>
-            Правила, срабатывающие в бою. Заглушить врага на первом ходу, стереть цель начисто,
-            обмануть смерть раз за забег, автоматически выиграть целый этаж. Каждый Глагол
-            переписывает то, как идёт бой.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>ФРАЗЫ — ПРИВИТЫЕ СПОСОБНОСТИ</h3>
-          <p>
-            Способности, взятые у других героев и вставленные в <em>вашего</em>. Комбо Монаха на
-            Рыцаре. Призыв спутника Магом. Границы классов перестают быть стенами.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
-          <h3>СЛОТЫ СТОЯТ ЧЕРНИЛ</h3>
-          <p>
-            Слотов ограниченное число, и каждый Фрагмент стоит Чернил, так что ваше Слово — это
-            настоящее решение по билду. Объединяйте дубликаты, чтобы поднять уровень Фрагмента,
-            или разбирайте их на Души. Больше слотов, больше Чернил и более редкие находки
-            открываются во вкладке <strong>Слова</strong> в Кузне Душ.
-          </p>
-        </div>
+      <div class="eternal__content">
+        <div class="eternal__chunk"><h3>РЕДКАЯ ФРАЗА</h3><p>Нужны 10 обрезков пергамента, форма фразы и редкая пустая страница. Заплатите 300 душ или 200 душ и 20 древних монет. Пресс отдаёт предпочтение недостающим фрагментам.</p></div>
+        <div class="eternal__chunk"><h3>ШЕСТЬ НОВЫХ СПУТНИКОВ</h3><p>К тебе могут присоединиться шесть новых спутников. Клаузулы трёх божественных спутников выпадают с противников из легенд и чемпионов. Клаузулы трёх ненаписанных титанов можно добыть только у чемпионов.</p></div>
+        <div class="release-links"><a href="../codex/index.html#scriptorium">КОДЕКС (EN) &rarr;</a></div>
       </div>
     </div>
-
-    <div class="eternal__pills reveal reveal-delay-4">
-      <div class="pill">49 ФРАГМЕНТОВ</div>
-      <div class="pill">ГЛИФЫ &middot; ГЛАГОЛЫ &middot; ФРАЗЫ</div>
-      <div class="pill">ПОСТОЯННАЯ МЕТА</div>
-      <div class="pill">ОБЪЕДИНИТЬ ИЛИ РАЗОБРАТЬ</div>
-      <div class="pill">УЛУЧШЕНИЯ В КУЗНЕ ДУШ</div>
-      <div class="pill">БЕСПЛАТНО (БАЗОВАЯ ИГРА)</div>
-    </div>
-
-    <p class="eternal__outro reveal reveal-delay-5">
-      КТО-ТО НАПИСАЛ ЭТУ БАШНЮ. ТЕПЕРЬ ВЫ МОЖЕТЕ НАПИСАТЬ СВОЮ.
-    </p>
-
   </div>
 </section>
 
@@ -1056,16 +1010,18 @@
       </p>
     </div>
 
-    <div class="eternal__grid">
+    <div class="climb-grid">
       <div class="eternal__image reveal reveal-delay-2">
-        <img src="../eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
+        <img loading="lazy" src="../eternal_climb_low.jpg" alt="LootShrine Eternal Climb mode — pixel art endless tower with stacking curses"
              onerror="this.parentElement.style.display='none'">
         <div class="eternal__image-vignette"></div>
         <div class="eternal__image-tag">ОТКРЫВАЕТСЯ НА 20-М ЭТАЖЕ</div>
       </div>
-
-      <div class="eternal__content reveal reveal-delay-3">
-        <div class="eternal__chunk">
+      <div class="climb-intro">
+        <div class="eternal__chunk"><h3>25 СТРАЖЕЙ</h3><p>На каждом десятом этаже вас ждёт страж. Следите за подготовкой особой атаки и будьте готовы ко второй фазе. После 250-го этажа стражи возвращаются в вознесённой форме.</p></div>
+        <div class="eternal__chunk"><h3>12 КЛЯТВ</h3><p>В Вечном Восхождении появились 12 клятв. Откажешься от щитов, чтобы все враги получали на 25% больше урона? Такова Клятва Стекла.</p></div>
+      </div>
+      <div class="eternal__chunk">
           <h3>ВЫ ЗАДАЁТЕ СТАВКИ</h3>
           <p>
             Каждые два этажа святилище предлагает три проклятия — <strong>Разъярённый</strong>,
@@ -1074,8 +1030,7 @@
             действует на всех врагов дальше. <strong>Проклятия складываются.</strong>
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>РИСК = НАГРАДА</h3>
           <p>
             Каждый забег приносит <strong>Древние монеты</strong> — валюту этого режима,
@@ -1084,18 +1039,7 @@
             правильного ответа нет, только то, сколько давления вы готовы нести.
           </p>
         </div>
-
-        <div class="eternal__chunk">
-          <h3>ДЕСЯТЬ СТРАЖЕЙ, ПЕРЕМЕШАННЫХ</h3>
-          <p>
-            Каждый десятый этаж сталкивает вас с одним из десяти уникальных двухфазных Стражей —
-            <strong>Хорос, Страж Уробороса</strong>, <strong>Маврос, Сшиватель Завесы</strong>,
-            <strong>Селена, Фонарь Имён</strong>, <strong>Око за Восхождением</strong> и ещё шестеро.
-            Порядок перемешивается каждый забег, поэтому два подъёма никогда не похожи.
-          </p>
-        </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>ПОДЪЁМ РАДИ ТАБЛИЦ ЛИДЕРОВ</h3>
           <p>
             Лучшая глубина в Вечном восхождении и общее число Древних монет попадают в отдельные
@@ -1104,14 +1048,12 @@
             <strong>Сундуки</strong>, чтобы следующий подъём был чуть сильнее.
           </p>
         </div>
-
-        <div class="eternal__chunk">
+      <div class="eternal__chunk">
           <h3>ЭХО И БЕСПЛАТНЫЕ СУНДУКИ СТРАЖЕЙ</h3>
           <p>
             Возьмите <strong>Эхо</strong> &mdash; героя другого игрока, &mdash; и он пойдёт рядом с вами. На этаже 2&ndash;4 боя, враги роняют добычу, а каждый Страж оставляет три бесплатных сундука: <strong>Божественный, Сундук Слова и Сундук монет</strong>. Шесть Фрагментов Слова встречаются только здесь.
           </p>
         </div>
-      </div>
     </div>
 
     <div class="eternal__pills reveal reveal-delay-4">
@@ -1119,7 +1061,7 @@
       <div class="pill">БЕЗ ПОТОЛКА ЭТАЖЕЙ</div>
       <div class="pill">НАКАПЛИВАЕМЫЕ ПРОКЛЯТИЯ</div>
       <div class="pill">ДРЕВНИЕ МОНЕТЫ</div>
-      <div class="pill">10 УНИКАЛЬНЫХ СТРАЖЕЙ</div>
+      <div class="pill">25 СТРАЖЕЙ</div>
       <div class="pill">МЕТА-ПРОГРЕСС</div>
       <div class="pill">ТАБЛИЦЫ ЛИДЕРОВ</div>
     </div>
@@ -1176,11 +1118,11 @@
 
     <div class="mm__motion">
       <figure class="mm__clip mm__clip--camp reveal reveal-delay-1">
-        <video data-src="../morrowmarch/loop_camp_night.mp4" poster="../morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="ЛАГЕРЬ НОЧЬЮ"></video>
+        <video data-src="../morrowmarch/loop_camp_night.mp4" data-poster="../morrowmarch/loop_camp_night.jpg" muted loop playsinline preload="none" aria-label="ЛАГЕРЬ НОЧЬЮ"></video>
         <figcaption>ЛАГЕРЬ НОЧЬЮ</figcaption>
       </figure>
       <figure class="mm__clip mm__clip--battle reveal reveal-delay-2">
-        <video data-src="../morrowmarch/loop_battle_day.mp4" poster="../morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="БИТВА НА СПИНЕ ТИТАНА"></video>
+        <video data-src="../morrowmarch/loop_battle_day.mp4" data-poster="../morrowmarch/loop_battle_day.jpg" muted loop playsinline preload="none" aria-label="БИТВА НА СПИНЕ ТИТАНА"></video>
         <figcaption>БИТВА НА СПИНЕ ТИТАНА</figcaption>
       </figure>
     </div>
@@ -1486,7 +1428,7 @@
       <div class="shorts__stage">
         <div class="shorts__player" id="shortsPlayer">
           <button class="shorts__poster" type="button" aria-label="СМОТРЕТЬ: С 1-ГО ПО 100-Й ЭТАЖ ЗА 40 СЕКУНД">
-            <img src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
+            <img loading="lazy" src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
             <span class="video-play-btn"></span>
           </button>
         </div>
@@ -1565,36 +1507,36 @@
         <p class="feature-tile__desc">До 6 врагов в переднем и заднем рядах. Падает передний — выдвигается задний. Приоритет цели важен.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">БОНУСЫ СЕТОВ</h3>
-        <p class="feature-tile__desc">Собирайте подходящие предметы, чтобы активировать бонусы сетов. Каждый сет вознаграждает свой стиль игры.</p>
+        <h3 class="feature-tile__title">120 КОМПЛЕКТОВ</h3>
+        <p class="feature-tile__desc">Бонусы за несколько предметов комплекта суммируются. У каждого героя четыре своих комплекта, ещё 12 доступны всем.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">ДЕРЕВЬЯ УМЕНИЙ</h3>
-        <p class="feature-tile__desc">Открывайте узлы за забег, сброс при смерти. Дерево каждого класса задаёт стиль боя в каждой попытке.</p>
+        <h3 class="feature-tile__title">МАСТЕРСТВО КЛАССА</h3>
+        <p class="feature-tile__desc">На IV и V уровнях мастерства героя открываются новые способности, именная плашка, рамка и титул.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
-        <h3 class="feature-tile__title">БОЖЕСТВЕННЫЕ ПРЕДМЕТЫ</h3>
-        <p class="feature-tile__desc">Сверхредкий лут только с боссов с уникальными механиками, ломающими правила. Нельзя пожертвовать — только надеть.</p>
+        <h3 class="feature-tile__title">НЕНАПИСАННЫЕ ПРЕДМЕТЫ</h3>
+        <p class="feature-tile__desc">С каждого чемпиона может выпасть его особый предмет. Новая редкость «Ненаписанный» выше божественной. Усилить предмет можно в кузнице.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-6">
         <h3 class="feature-tile__title">СИСТЕМА ТОРГОВЦА</h3>
         <p class="feature-tile__desc">Теневой Торговец следует за вами по башне, растёт между забегами через задания и редкие артефакты.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-1">
-        <h3 class="feature-tile__title">ОБЪЕДИНЕНИЕ ПРЕДМЕТОВ</h3>
-        <p class="feature-tile__desc">Объединяйте два предмета одной редкости, чтобы получить выше рангом. От Обычного через Необычный, Редкий, Эпический, Легендарный, Мифический и Космический до Небесного. Нельзя объединять только Божественные, Проклятые и Сетовые.</p>
+        <h3 class="feature-tile__title">СУНДУК В АРСЕНАЛЕ</h3>
+        <p class="feature-tile__desc">Расширьте хранилище до 84 ячеек на трёх вкладках. Массовая продажа затронет только открытую вкладку.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-2">
-        <h3 class="feature-tile__title">160+ ДОСТИЖЕНИЙ</h3>
-        <p class="feature-tile__desc">Полная интеграция с Game Center: достижения за прогресс, бои, коллекционирование и скрытые вехи.</p>
+        <h3 class="feature-tile__title">419 ДОСТИЖЕНИЙ</h3>
+        <p class="feature-tile__desc">Получайте очки за первое Ненаписанное слово, новых спутников и рекорды в Вечном Восхождении.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-3">
-        <h3 class="feature-tile__title">ВЫЗОВЫ-ПРИЗРАКИ</h3>
-        <p class="feature-tile__desc">Бросайте друзьям вызов через код забега. Гоняйтесь с призраками и сравнивайте билды напрямую. Победитель получает бонусные души для мета-прогресса.</p>
+        <h3 class="feature-tile__title">СБОРКИ СООБЩЕСТВА</h3>
+        <p class="feature-tile__desc">В разделе «Соперники» изучай сборки сообщества и голосуй за лучшие. Новые таблицы лидеров учитывают победы на охоте и количество созданных слов.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-4">
-        <h3 class="feature-tile__title">73+ ТАБЛИЦЫ ЛИДЕРОВ</h3>
-        <p class="feature-tile__desc">Глобальные и по классам таблицы лидеров Game Center. Гонитесь за высшим этажом, числом убитых врагов, скоростью забега и не только.</p>
+        <h3 class="feature-tile__title">ТАБЛИЦЫ ЛИДЕРОВ</h3>
+        <p class="feature-tile__desc">Сравните результаты охоты по классам или с друзьями из Game Center. Для созданных слов и Ненаписанных предметов есть отдельные таблицы.</p>
       </div>
       <div class="feature-tile reveal reveal-delay-5">
         <h3 class="feature-tile__title">ЭХО</h3>
