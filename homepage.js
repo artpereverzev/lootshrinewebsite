@@ -183,6 +183,7 @@ function openClassModal(portraitImg, introImg, name, epithet, quote, unlock) {
   img.src = introImg;
   imgEl.replaceChildren(img);
 
+  overlay.querySelector('.class-modal__body').scrollTop = 0;
   overlay.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
