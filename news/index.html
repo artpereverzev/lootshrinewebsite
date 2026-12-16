@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LootShrine — News & Patch Notes</title>
-  <meta name="description" content="Latest news, patch notes, and balance updates for LootShrine — a free-to-try pixel art roguelite RPG for iOS." />
+  <meta name="description" content="LootShrine 1.8.3 patch notes. Discover the Tower Hunt, Word Scriptorium, new battle companions and seasonal Expeditions." />
   <meta name="author" content="LootShrine" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#1A1A2E" />
@@ -23,10 +23,10 @@
   <!-- Open Graph -->
   <meta property="og:site_name" content="LootShrine" />
   <meta property="og:title" content="LootShrine — News & Patch Notes" />
-  <meta property="og:description" content="Latest news, patch notes, and balance updates for LootShrine — a free-to-try pixel art roguelite RPG for iOS." />
+  <meta property="og:description" content="LootShrine 1.8.3 patch notes. Discover the Tower Hunt, Word Scriptorium, new battle companions and seasonal Expeditions." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lootshrine.com/news/" />
-  <meta property="og:image" content="https://lootshrine.com/main_menu.jpg" />
+  <meta property="og:image" content="https://lootshrine.com/art/183/tower-hunt.jpg" />
   <meta property="og:image:alt" content="LootShrine — pixel art roguelite RPG for iOS" />
   <meta property="og:locale" content="en_US" />
 
@@ -34,7 +34,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LootShrine — News & Patch Notes" />
   <meta name="twitter:description" content="Patch notes and updates for LootShrine — a pixel art roguelite RPG for iOS." />
-  <meta name="twitter:image" content="https://lootshrine.com/main_menu.jpg" />
+  <meta name="twitter:image" content="https://lootshrine.com/art/183/tower-hunt.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -760,6 +760,8 @@ body::after {
   .news-card__lead { font-size: 14px; }
 }
 </style>
+  <link rel="stylesheet" href="../release-183.css">
+  <script defer src="../release-183.js"></script>
 </head>
 
 <body>
@@ -852,11 +854,53 @@ body::after {
   <div class="container">
     <div class="news__list">
 
+      <!-- v1.8.3 -->
+      <article id="v1-8-3" class="news-card patch-183">
+        <div class="news-card__header">
+          <span class="news-card__version">v1.8.3</span>
+          <span class="news-card__badge news-card__badge--latest">SUBMITTED FOR REVIEW</span>
+        </div>
+        <h2 class="news-card__title">THE TOWER HUNT</h2>
+        <img src="../art/183/tower-hunt.jpg" width="1280" height="720" alt="The Tower Hunt" decoding="async">
+        <p>Climbers, if you want to meet Mirel, start in the Corrupted Gardens. Defeat a Unique there and Fabled enemies can appear. Bring one down and you’ve drawn out the region’s Champion. When Mirel shows you a Bloom, strike it. Below half HP, she can grow it back as a fist. That’s when you Defend.</p>
+        <h3>12 regions, 12 Champions</h3>
+        <p>Track <strong>96 Uniques, 36 Fabled enemies and 12 Champions</strong> in the Bestiary. Each region has its own trail, and every hero shares your progress. In Eternal Climb, ordinary battles can draw from all 12 regions starting on floor 1. Every tenth floor still belongs to a Warden.</p>
+        <p>The first win against a Champion unlocks a portrait. Each Champion guards a piece of <strong>Unwritten equipment</strong>, one rarity above Divine. It has a 25% chance to drop. The fourth eligible win against that Champion guarantees your first copy. You can empower it at the Forge.</p>
+        <a class="patch-link" href="../codex/index.html#hunt">FIND A FOE OR REWARD &rarr;</a>
+        <h3>The Word Scriptorium</h3>
+        <img src="../authors_word.jpg" alt="A new Word rises from an open book beneath the press" width="1672" height="941" loading="lazy">
+        <p>Open Word Artifact and choose a Form and a Blank Page. Add Parchment Scraps, then pay in Souls or spend Ancient Coins to bring the Soul cost down. The press favors a missing design of the type and rarity you chose.</p>
+        <p>For a Rare Clause, bring 10 Scraps, a Clause Form and a Rare Blank Page. The price is 300 Souls, or 200 Souls and 20 Ancient Coins. Save Name Scraps and Unwritten materials for <strong>three Glyphs and three Clauses</strong> you can only make here.</p>
+        <p>Six more Clauses call companions into battle. Fabled enemies and Champions can drop the Divine Clauses for Kharuun, Tarnok and Saelis. Only Champions can drop the Unwritten Clauses for Varkhos, Ordan and Seraphel.</p>
+        <a class="patch-link" href="../codex/index.html#scriptorium">SEE THE PRICES AND FRAGMENTS &rarr;</a>
+        <h3>Wintertide · December 15 – January 7</h3>
+        <img src="../art/183/wintertide.jpg" alt="Wintertide at the Cold Hearth" width="1280" height="720" loading="lazy">
+        <p>Eight seasonal Expeditions join the calendar. During Wintertide, look for the Cold Hearth from floor 3 in Adventure or Eternal Climb. Change your action to earn Nice marks. Every fifth mark brings a Gift. Repeat an action and you get Coal. If you hear sleigh bells, check the list again. Father Rime can turn it upside down.</p>
+        <h3>More ways to climb</h3>
+        <ul class="news-card__list">
+          <li>Choose from 12 Oaths in Eternal Climb. Take the Oath of Glass and give up shields to make enemies take 25% more damage.</li>
+          <li>Find 60 new equipment sets, reach Mastery IV and V, and earn new titles, frames and nameplates.</li>
+          <li>Expand the Armory Stash to 84 slots across three tabs. Bulk sales apply only to the open tab.</li>
+          <li>Meet 60 new regular enemies in Adventure and fight across 20 new animated battlefields in Eternal Climb.</li>
+          <li>Earn achievements for crafting Unwritten Words, summoning new companions and reaching deeper into Eternal Climb.</li>
+        </ul>
+        <h3>Rivals and rankings</h3>
+        <p>Visit Community Builds in Rivals to inspect shared builds and vote for your favorites. Compare Hunt scores by class or with Game Center friends. Separate boards track how many Words you’ve inscribed and Unwritten items you’ve collected.</p>
+        <h3>Fixes from your reports</h3>
+        <ul class="news-card__list">
+          <li>Expedition bosses that summon minions can no longer roll Linked. Their summons can no longer roll Undying or Splitting.</li>
+          <li>The Gap-Keeper’s second phase now lets you finish the bridge and take the last point of HP.</li>
+          <li>With a full bag, only Divine and Unwritten equipment from direct enemy drops goes to Armory mail. Boss chests and paid chests protect every overflow item.</li>
+          <li>We fixed crashes in Expeditions, corrected level-up bonuses to health and attack, and reduced the work your device does during long battles.</li>
+        </ul>
+        <p>Thanks for sending in the fights that caught you out. See you in the Gardens.<br>— Tim</p>
+      </article>
+
       <!-- v1.8.2 -->
       <article class="news-card reveal">
         <div class="news-card__header">
           <span class="news-card__version">v1.8.2</span>
-          <span class="news-card__badge news-card__badge--latest">LATEST</span>
+          <span class="news-card__badge news-card__badge--latest">LATEST RELEASE</span>
           <span class="news-card__badge">MAJOR UPDATE</span>
         </div>
         <h2 class="news-card__title">THE FOUR RIDERS, 25 WARDENS, FOUR NEW EXPEDITIONS, AND A HARD MODE FOR THE ADD-ONS</h2>
