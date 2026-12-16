@@ -10,7 +10,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/"/>
-<lastmod>2026-11-25</lastmod>
+<lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -27,7 +27,7 @@
       <image:title>LootShrine hero select — 27 heroes</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/screens/en/05_camp.jpg</image:loc>
+      <image:loc>https://lootshrine.com/screens/en/05_shrine.jpg</image:loc>
       <image:title>LootShrine camp and shrine</image:title>
     </image:image>
     <image:image>
@@ -43,13 +43,37 @@
       <image:loc>https://lootshrine.com/kalzania/kalzania_key.jpg</image:loc>
       <image:title>Kalzania: The Unspent Year — the first LootShrine expansion</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/tower-hunt.jpg</image:loc>
+      <image:title>LootShrine — The Tower Hunt</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/authors_word.jpg</image:loc>
+      <image:title>LootShrine — Word Scriptorium</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/wintertide.jpg</image:loc>
+      <image:title>LootShrine — Wintertide</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://lootshrine.com/news/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/tower-hunt.jpg</image:loc>
+      <image:title>LootShrine — The Tower Hunt</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/authors_word.jpg</image:loc>
+      <image:title>LootShrine — Word Scriptorium</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/wintertide.jpg</image:loc>
+      <image:title>LootShrine — Wintertide</image:title>
+    </image:image>
   </url>
 
   <url>
@@ -70,12 +94,12 @@
 
   <url>
     <loc>https://lootshrine.com/codex/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_classes.jpg</image:loc>
-      <image:title>LootShrine hero selection — twenty heroes</image:title>
+      <image:loc>https://lootshrine.com/screens/en/02_heroes.jpg</image:loc>
+      <image:title>LootShrine — Heroes</image:title>
     </image:image>
   </url>
 
@@ -97,7 +121,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/press/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/press/"/>
-<lastmod>2026-11-25</lastmod>
+<lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -105,44 +129,56 @@
       <image:title>LootShrine key art</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_gameplay.jpg</image:loc>
-      <image:title>LootShrine gameplay screenshot</image:title>
+      <image:loc>https://lootshrine.com/screens/en/01_battle.jpg</image:loc>
+      <image:title>LootShrine — Battle</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_classes.jpg</image:loc>
-      <image:title>LootShrine class selection screenshot</image:title>
+      <image:loc>https://lootshrine.com/screens/en/02_heroes.jpg</image:loc>
+      <image:title>LootShrine — Heroes</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_skills.jpg</image:loc>
-      <image:title>LootShrine skill tree screenshot</image:title>
+      <image:loc>https://lootshrine.com/screens/en/03_champions.jpg</image:loc>
+      <image:title>LootShrine — Hunt the Champions</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_item1.jpg</image:loc>
-      <image:title>LootShrine inventory screenshot</image:title>
+      <image:loc>https://lootshrine.com/screens/en/05_shrine.jpg</image:loc>
+      <image:title>LootShrine — Shrine</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_item2.jpg</image:loc>
-      <image:title>LootShrine equipment screenshot</image:title>
+      <image:loc>https://lootshrine.com/screens/en/06_word.jpg</image:loc>
+      <image:title>LootShrine — Word Artifact</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_leaderboards.jpg</image:loc>
-      <image:title>LootShrine Game Center leaderboards</image:title>
+      <image:loc>https://lootshrine.com/screens/en/10_leaderboards.jpg</image:loc>
+      <image:title>LootShrine — Leaderboards</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_metaupgrades.jpg</image:loc>
-      <image:title>LootShrine shrine meta upgrades</image:title>
+      <image:loc>https://lootshrine.com/screens/en/04_soulforge.jpg</image:loc>
+      <image:title>LootShrine — Soul Forge</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_codex_enemies.jpg</image:loc>
-      <image:title>LootShrine codex of enemies</image:title>
+      <image:loc>https://lootshrine.com/screens/en/07_bestiary.jpg</image:loc>
+      <image:title>LootShrine — Bestiary</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lootshrine.com/scr_achievements.jpg</image:loc>
-      <image:title>LootShrine achievements</image:title>
+      <image:loc>https://lootshrine.com/screens/en/08_achievements.jpg</image:loc>
+      <image:title>LootShrine — Achievements</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lootshrine.com/eternal_climb_low.jpg</image:loc>
       <image:title>LootShrine Eternal Climb key art</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/tower-hunt.jpg</image:loc>
+      <image:title>LootShrine — The Tower Hunt</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/authors_word.jpg</image:loc>
+      <image:title>LootShrine — Word Scriptorium</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lootshrine.com/art/183/wintertide.jpg</image:loc>
+      <image:title>LootShrine — Wintertide</image:title>
     </image:image>
   </url>
 
@@ -165,7 +201,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -189,7 +225,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/press/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/press/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -213,7 +249,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -237,7 +273,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/press/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/press/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -261,7 +297,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -285,7 +321,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://lootshrine.com/ko/press/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://lootshrine.com/ja/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lootshrine.com/press/"/>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
