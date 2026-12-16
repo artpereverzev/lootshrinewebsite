@@ -660,10 +660,9 @@ body::after {
 .about__visual-track {
   position: relative;
   inset: auto;
-  width: auto;
-  height: 100%;
-  max-height: 680px;
-  aspect-ratio: 9 / 19.5;
+  /* Reserve room for both arrow buttons and the pixel frame. */
+  width: min(312px, 100% - 96px);
+  aspect-ratio: 660 / 1435;
   border: 1px solid rgba(255,215,0,0.12);
   box-shadow: 0 0 60px rgba(0,0,0,0.45);
 }
@@ -1394,7 +1393,7 @@ body::after {
 @media (max-width: 800px) {
   .about__grid { grid-template-columns: 1fr; }
   .about__visual-canvas { min-height: 560px; }
-  .about__visual-track { max-height: 600px; }
+  .about__visual-track { max-width: 275px; }
   .about__nav--prev { left: 0; }
   .about__nav--next { right: 0; }
   .classes__layout { grid-template-columns: 1fr; }
@@ -1835,10 +1834,10 @@ body::after {
 @media(max-width:520px){
   .about__visual-canvas {flex:none;min-height:0}
   .about__visual {height:auto}
-  .about__visual-track {width:min(72vw,275px);height:auto}
-  .about__nav {width:30px}
-  .about__nav--prev {left:-4px}
-  .about__nav--next {right:-4px}
+  .about > .container {padding-inline:0}
+  .about__text {padding-inline:var(--gutter)}
+  .about__visual-track {width:calc(100% - 84px)}
+  .about__nav {width:34px}
 }
 @media(prefers-reduced-motion:reduce){
   .hero *, .reveal {animation:none!important;transition:none!important}
