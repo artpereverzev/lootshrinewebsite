@@ -1,0 +1,42 @@
+/* Keep the links clear of the wordmark and the store button, including
+   when a browser overrides the pixel font or increases its minimum size. */
+.nav__links {
+  margin-inline: 12px;
+  flex-wrap: wrap;
+  row-gap: 0;
+  line-height: 1.4;
+}
+
+.nav:lang(ru) .nav__inner {
+  max-width: 1380px;
+}
+
+/* Russian has the longest labels. Keep all ten on one line on laptops. */
+@media (max-width: 1349px) {
+  .nav:lang(ru) .nav__links { column-gap: clamp(8px, 10vw - 112px, 14px); }
+  .nav:lang(ru) .nav__links a { font-size: 8px; letter-spacing: 0; }
+}
+@media (max-width: 1179px) {
+  .nav:lang(en) .nav__links a { font-size: 8px; letter-spacing: 0; }
+}
+
+/* Use the existing drawer before the controls run into the links. */
+@media (max-width: 1199px) {
+  .nav:lang(ru) :is(.nav__links, .nav__btn, .nav__discord, .lang) { display: none; }
+  .nav:lang(ru) .nav__toggle { display: flex; }
+}
+
+/* Keep the last links and language picker reachable on short screens. */
+.nav__mobile {
+  max-height: calc(100vh - 62px);
+  max-height: calc(100dvh - 62px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.nav__mobile > * { flex-shrink: 0; }
+@media (min-width: 1101px) {
+  .nav:not(:lang(ru)) .nav__mobile.open { display: none; }
+}
+@media (min-width: 1200px) {
+  .nav__mobile.open { display: none; }
+}
