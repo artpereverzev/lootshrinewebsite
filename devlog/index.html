@@ -521,7 +521,9 @@ body::after {
   border: 1px solid rgba(255,215,0,0.18);
   padding: 1px 6px;
   border-radius: 2px;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 .article__list {
   font-family: var(--font-body);
@@ -549,16 +551,6 @@ body::after {
   clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 .article__list li strong { color: var(--text-hi); font-weight: 700; }
-.article__list li code {
-  font-family: var(--font-mono);
-  font-size: 0.88em;
-  color: var(--gold);
-  background: rgba(255,215,0,0.08);
-  border: 1px solid rgba(255,215,0,0.18);
-  padding: 1px 6px;
-  border-radius: 2px;
-  white-space: nowrap;
-}
 
 /* Callout box (pull-quote style) */
 .article__callout {
