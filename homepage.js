@@ -299,68 +299,56 @@ document.addEventListener('keydown', function(e) {
   vids.forEach(function(v) { io.observe(v); });
 })();
 
-/* ── Gameplay Shorts: played from this site, YouTube one tap away ──
-   The videos are files on lootshrine.com, not YouTube embeds: an embedded
-   YouTube player asks many visitors to sign in "to confirm you're not a bot"
-   (VPNs, some countries, no YouTube cookies) and then plays nothing. */
+/* Gameplay previews. Localized edits have slightly different chapter timings. */
 (function() {
-  var player = document.getElementById('shortsPlayer');
-  if (!player) return;
-  var items = document.querySelectorAll('.shorts__item');
-  var filters = document.querySelectorAll('.shorts__filter');
-  var nowEl = document.getElementById('shortsNow');
-  var ytEl = document.getElementById('shortsYt');
-
-  function current() { return document.querySelector('.shorts__item.active') || items[0]; }
-  function load(item) {
-    var v = player.querySelector('video');
-    if (!v) {
-      v = document.createElement('video');
-      v.setAttribute('controls', '');
-      v.setAttribute('playsinline', '');
-      v.preload = 'auto';
-      player.innerHTML = '';
-      player.appendChild(v);
+  const panel = document.querySelector('.game-film');
+  if (!panel) return;
+  const video = panel.querySelector('video');
+  const formats = panel.querySelectorAll('[data-frames]');
+  const chapters = panel.querySelectorAll('[data-scene]');
+  let starts;
+  function select(format) {
+    starts = format.dataset.frames.split(',').map(frame => Number(frame) / 30);
+    formats.forEach(item => item.setAttribute('aria-pressed', String(item === format)));
+    chapters.forEach((button, i) => {
+      button.querySelector('time').textContent = '0:' + String(Math.floor(starts[i])).padStart(2, '0');
+    });
+    video.setAttribute('aria-label', panel.dataset.title + ' · ' + format.textContent);
+  }
+  function mark() {
+    chapters.forEach((button, i) => {
+      const current = video.currentTime >= starts[i] && (i === starts.length - 1 || video.currentTime < starts[i + 1]);
+      if (current) button.setAttribute('aria-current', 'true');
+      else button.removeAttribute('aria-current');
+    });
+  }
+  function startAt(time) {
+    video.currentTime = time;
+    video.play().catch(() => { /* Native controls remain available if playback is blocked. */ });
+    const bounds = video.getBoundingClientRect();
+    if (bounds.top < 60 || bounds.bottom > window.innerHeight) {
+      video.scrollIntoView({ block: 'center' });
     }
-    v.poster = item.getAttribute('data-poster');
-    v.src = item.getAttribute('data-video');
-    v.setAttribute('aria-label', item.getAttribute('data-title'));
-    var p = v.play();
-    if (p && p.catch) p.catch(function() {});   // autoplay refused: the controls are there
   }
-  function select(item) {
-    items.forEach(function(i) {
-      var on = i === item;
-      i.classList.toggle('active', on);
-      i.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    if (nowEl) nowEl.textContent = item.getAttribute('data-title');
-    if (ytEl) ytEl.href = 'https://www.youtube.com/shorts/' + item.getAttribute('data-yt');
-  }
-
-  var poster = player.querySelector('.shorts__poster');
-  if (poster) poster.addEventListener('click', function() { load(current()); });
-  items.forEach(function(item) {
-    item.addEventListener('click', function() {
-      select(item);
-      load(item);
-      var r = player.getBoundingClientRect();
-      if (r.top < 64 || r.bottom > window.innerHeight) {
-        player.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    });
-  });
-  filters.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var cat = btn.getAttribute('data-filter');
-      filters.forEach(function(b) {
-        var on = b === btn;
-        b.classList.toggle('active', on);
-        b.setAttribute('aria-selected', on ? 'true' : 'false');
-      });
-      items.forEach(function(i) {
-        i.hidden = !(cat === 'all' || i.getAttribute('data-cat') === cat);
-      });
-    });
-  });
+  formats.forEach(format => format.addEventListener('click', () => {
+    if (format.getAttribute('aria-pressed') === 'true') return;
+    const time = video.ended ? 0 : video.currentTime;
+    const playing = !video.paused;
+    const scene = Math.max(0, starts.filter(t => t <= time).length - 1);
+    const offset = time - starts[scene];
+    select(format);
+    video.poster = format.dataset.cover;
+    video.src = format.dataset.file;
+    video.width = Number(format.dataset.width);
+    video.height = Number(format.dataset.height);
+    if (playing) startAt(starts[scene] + offset);
+    else if (time) video.currentTime = starts[scene] + offset;
+    mark();
+  }));
+  chapters.forEach((button, i) => button.addEventListener('click', () => startAt(starts[i])));
+  select(formats[0]);
+  video.addEventListener('timeupdate', mark);
+  video.addEventListener('seeked', mark);
+  mark();
+  panel.querySelector('.game-film__links').hidden = false;
 })();

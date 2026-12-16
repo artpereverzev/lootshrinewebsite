@@ -1460,70 +1460,31 @@
 
 <div class="divider"></div>
 
-<!-- VIDEO — GAMEPLAY SHORTS -->
+<!-- Gameplay recorded for version 1.8.3 -->
 <section class="video-section section" id="gameplay">
   <div class="container" style="text-align: center;">
-    <span class="tag reveal">// ゲームプレイ ショート</span>
+    <span class="tag reveal">// ゲームプレイ · 1.8.3</span>
     <h2 class="section-title reveal reveal-delay-1">実際の動きを見る</h2>
-    <p class="section-body reveal reveal-delay-2" style="margin: 0 auto; max-width: 560px;">ゲーム内で録画した実際のプレイ。ショートを選ぶとここで再生されます。</p>
-    <div class="shorts reveal reveal-delay-3">
-      <div class="shorts__stage">
-        <div class="shorts__player" id="shortsPlayer">
-          <button class="shorts__poster" type="button" aria-label="再生: 40秒で1階から100階へ">
-            <img loading="lazy" src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
-            <span class="video-play-btn"></span>
-          </button>
-        </div>
-        <p class="shorts__now" id="shortsNow">40秒で1階から100階へ</p>
-        <a class="shorts__yt" id="shortsYt" href="https://www.youtube.com/shorts/IpvV3IVC_fE" target="_blank" rel="noopener">YouTube で見る</a>
+    <p class="section-body reveal reveal-delay-2" style="margin: 0 auto; max-width: 560px;">画面を選ぶか、見たい戦いから再生できます。LootShrine 1.8.3 で収録しました。</p>
+    <div class="game-film" data-title="LootShrine 1.8.3 · ゲームプレイ">
+      <div class="game-film__screen">
+        <video width="720" height="1560" playsinline controls preload="none" poster="/gameplay/183/ja/iphone.jpg" src="/gameplay/183/ja/iphone.mp4" aria-label="LootShrine 1.8.3 · ゲームプレイ · iPhone"><a href="/gameplay/183/ja/iphone.mp4">LootShrine 1.8.3 · ゲームプレイ</a></video>
       </div>
-      <div class="shorts__side">
-        <div class="shorts__filters" role="tablist">
-          <button class="shorts__filter active" type="button" role="tab" aria-selected="true" data-filter="all">すべて</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="adventure">冒険</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="kalzania">カルザニア</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="features">機能</button>
+      <div class="game-film__links" hidden>
+        <div class="game-film__formats" role="group" aria-label="画面">
+            <button type="button" data-file="/gameplay/183/ja/iphone.mp4" data-cover="/gameplay/183/ja/iphone.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,366,455,620">iPhone</button>
+            <button type="button" data-file="/gameplay/183/ja/ipad.mp4" data-cover="/gameplay/183/ja/ipad.jpg" data-width="960" data-height="1280" data-frames="0,105,194,260,366,459,624">iPad</button>
+            <button type="button" data-file="/gameplay/183/ja/outer.mp4" data-cover="/gameplay/183/ja/outer.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,366,459,624">Duo（閉じた状態）</button>
+            <button type="button" data-file="/gameplay/183/ja/inner.mp4" data-cover="/gameplay/183/ja/inner.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,366,459,624">Duo（開いた状態）</button>
         </div>
-        <div class="shorts__grid" id="shortsGrid">
-          <!-- To add a Short: copy one button below. Put the video in /shorts/
-               (720x1280 MP4, H.264 + AAC, faststart) and a 540x960 JPG poster
-               beside it; set data-video / data-poster to them, data-yt to the id
-               in youtube.com/shorts/<id> (the "watch on YouTube" link),
-               data-cat (adventure / kalzania / features), and the title in
-               data-title and the caption. The video plays on the site itself:
-               YouTube embeds ask many visitors to sign in first. -->
-          <button class="shorts__item active" type="button" aria-pressed="true" data-video="../shorts/adv2_the_climb.mp4" data-poster="../shorts/adv2_the_climb.jpg" data-yt="IpvV3IVC_fE" data-cat="adventure" data-title="40秒で1階から100階へ">
-            <img src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/IpvV3IVC_fE/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">冒険</span>40秒で1階から100階へ</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/adv1_ten_bosses.mp4" data-poster="../shorts/adv1_ten_bosses.jpg" data-yt="YSeIzVAYpEA" data-cat="adventure" data-title="全10体のボス">
-            <img src="../shorts/adv1_ten_bosses.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/YSeIzVAYpEA/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">冒険</span>全10体のボス</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz1_ten_regions.mp4" data-poster="../shorts/kz1_ten_regions.jpg" data-yt="FhCQALgFd-w" data-cat="kalzania" data-title="カルザニアの10の地方">
-            <img src="../shorts/kz1_ten_regions.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/FhCQALgFd-w/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">カルザニア</span>カルザニアの10の地方</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz2_king_corvain.mp4" data-poster="../shorts/kz2_king_corvain.jpg" data-yt="-X6DEjBPaho" data-cat="kalzania" data-title="50階・コルヴェイン王">
-            <img src="../shorts/kz2_king_corvain.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/-X6DEjBPaho/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">カルザニア</span>50階・コルヴェイン王</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz3_boss_loot_camp.mp4" data-poster="../shorts/kz3_boss_loot_camp.jpg" data-yt="u3lFgTaAjTg" data-cat="kalzania" data-title="カルザニアのボスが落とすもの">
-            <img src="../shorts/kz3_boss_loot_camp.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/u3lFgTaAjTg/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">カルザニア</span>カルザニアのボスが落とすもの</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short2_boss_loot_to_build.mp4" data-poster="../shorts/short2_boss_loot_to_build.jpg" data-yt="xVtSSLjuYc0" data-cat="features" data-title="ボスの戦利品から完成ビルドへ">
-            <img src="../shorts/short2_boss_loot_to_build.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/xVtSSLjuYc0/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">機能</span>ボスの戦利品から完成ビルドへ</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short1_echo_last_stand.mp4" data-poster="../shorts/short1_echo_last_stand.jpg" data-yt="0M5x0CKv9Tw" data-cat="features" data-title="HP1。エコーが身代わりに">
-            <img src="../shorts/short1_echo_last_stand.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/0M5x0CKv9Tw/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">機能</span>HP1。エコーが身代わりに</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short3_now_on_ipad.mp4" data-poster="../shorts/short3_now_on_ipad.jpg" data-yt="ROlRSQcb5Q0" data-cat="features" data-title="iPad 向けに最適化">
-            <img src="../shorts/short3_now_on_ipad.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/ROlRSQcb5Q0/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">機能</span>iPad 向けに最適化</span>
-          </button>
+        <div role="group" aria-label="チャプター">
+            <button type="button" data-scene><time></time>ユニークと伝説のユニーク</button>
+            <button type="button" data-scene><time></time>英雄選択</button>
+            <button type="button" data-scene><time></time>門番</button>
+            <button type="button" data-scene><time></time>言葉のアーティファクト</button>
+            <button type="button" data-scene><time></time>ソウルフォージ</button>
+            <button type="button" data-scene><time></time>5体の守護者</button>
+            <button type="button" data-scene><time></time>勇士のミレルとイスラ</button>
         </div>
       </div>
     </div>

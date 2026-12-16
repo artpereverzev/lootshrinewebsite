@@ -1459,70 +1459,31 @@
 
 <div class="divider"></div>
 
-<!-- VIDEO — GAMEPLAY SHORTS -->
+<!-- Gameplay recorded for version 1.8.3 -->
 <section class="video-section section" id="gameplay">
   <div class="container" style="text-align: center;">
-    <span class="tag reveal">// 게임플레이 쇼츠</span>
+    <span class="tag reveal">// 게임 플레이 · 1.8.3</span>
     <h2 class="section-title reveal reveal-delay-1">직접 확인해 보세요</h2>
-    <p class="section-body reveal reveal-delay-2" style="margin: 0 auto; max-width: 560px;">게임에서 직접 녹화한 실제 플레이. 쇼츠를 고르면 바로 여기서 재생됩니다.</p>
-    <div class="shorts reveal reveal-delay-3">
-      <div class="shorts__stage">
-        <div class="shorts__player" id="shortsPlayer">
-          <button class="shorts__poster" type="button" aria-label="재생: 40초 만에 1층부터 100층까지">
-            <img loading="lazy" src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" decoding="async">
-            <span class="video-play-btn"></span>
-          </button>
-        </div>
-        <p class="shorts__now" id="shortsNow">40초 만에 1층부터 100층까지</p>
-        <a class="shorts__yt" id="shortsYt" href="https://www.youtube.com/shorts/IpvV3IVC_fE" target="_blank" rel="noopener">YouTube에서 보기</a>
+    <p class="section-body reveal reveal-delay-2" style="margin: 0 auto; max-width: 560px;">화면을 선택하거나 원하는 전투부터 재생하세요. LootShrine 1.8.3에서 녹화했습니다.</p>
+    <div class="game-film" data-title="LootShrine 1.8.3 · 게임 플레이">
+      <div class="game-film__screen">
+        <video width="720" height="1560" playsinline controls preload="none" poster="/gameplay/183/ko/iphone.jpg" src="/gameplay/183/ko/iphone.mp4" aria-label="LootShrine 1.8.3 · 게임 플레이 · iPhone"><a href="/gameplay/183/ko/iphone.mp4">LootShrine 1.8.3 · 게임 플레이</a></video>
       </div>
-      <div class="shorts__side">
-        <div class="shorts__filters" role="tablist">
-          <button class="shorts__filter active" type="button" role="tab" aria-selected="true" data-filter="all">전체</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="adventure">모험</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="kalzania">칼자니아</button>
-          <button class="shorts__filter" type="button" role="tab" aria-selected="false" data-filter="features">기능</button>
+      <div class="game-film__links" hidden>
+        <div class="game-film__formats" role="group" aria-label="화면">
+            <button type="button" data-file="/gameplay/183/ko/iphone.mp4" data-cover="/gameplay/183/ko/iphone.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,358,451,616">iPhone</button>
+            <button type="button" data-file="/gameplay/183/ko/ipad.mp4" data-cover="/gameplay/183/ko/ipad.jpg" data-width="960" data-height="1280" data-frames="0,105,194,260,366,459,622">iPad</button>
+            <button type="button" data-file="/gameplay/183/ko/outer.mp4" data-cover="/gameplay/183/ko/outer.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,366,454,617">Duo 접은 화면</button>
+            <button type="button" data-file="/gameplay/183/ko/inner.mp4" data-cover="/gameplay/183/ko/inner.jpg" data-width="720" data-height="1560" data-frames="0,105,194,260,366,459,624">Duo 펼친 화면</button>
         </div>
-        <div class="shorts__grid" id="shortsGrid">
-          <!-- To add a Short: copy one button below. Put the video in /shorts/
-               (720x1280 MP4, H.264 + AAC, faststart) and a 540x960 JPG poster
-               beside it; set data-video / data-poster to them, data-yt to the id
-               in youtube.com/shorts/<id> (the "watch on YouTube" link),
-               data-cat (adventure / kalzania / features), and the title in
-               data-title and the caption. The video plays on the site itself:
-               YouTube embeds ask many visitors to sign in first. -->
-          <button class="shorts__item active" type="button" aria-pressed="true" data-video="../shorts/adv2_the_climb.mp4" data-poster="../shorts/adv2_the_climb.jpg" data-yt="IpvV3IVC_fE" data-cat="adventure" data-title="40초 만에 1층부터 100층까지">
-            <img src="../shorts/adv2_the_climb.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/IpvV3IVC_fE/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">모험</span>40초 만에 1층부터 100층까지</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/adv1_ten_bosses.mp4" data-poster="../shorts/adv1_ten_bosses.jpg" data-yt="YSeIzVAYpEA" data-cat="adventure" data-title="보스 10종 전부">
-            <img src="../shorts/adv1_ten_bosses.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/YSeIzVAYpEA/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">모험</span>보스 10종 전부</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz1_ten_regions.mp4" data-poster="../shorts/kz1_ten_regions.jpg" data-yt="FhCQALgFd-w" data-cat="kalzania" data-title="칼자니아의 10개 지역">
-            <img src="../shorts/kz1_ten_regions.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/FhCQALgFd-w/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">칼자니아</span>칼자니아의 10개 지역</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz2_king_corvain.mp4" data-poster="../shorts/kz2_king_corvain.jpg" data-yt="-X6DEjBPaho" data-cat="kalzania" data-title="50층, 코르베인 왕">
-            <img src="../shorts/kz2_king_corvain.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/-X6DEjBPaho/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">칼자니아</span>50층, 코르베인 왕</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/kz3_boss_loot_camp.mp4" data-poster="../shorts/kz3_boss_loot_camp.jpg" data-yt="u3lFgTaAjTg" data-cat="kalzania" data-title="칼자니아 보스의 전리품">
-            <img src="../shorts/kz3_boss_loot_camp.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/u3lFgTaAjTg/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">칼자니아</span>칼자니아 보스의 전리품</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short2_boss_loot_to_build.mp4" data-poster="../shorts/short2_boss_loot_to_build.jpg" data-yt="xVtSSLjuYc0" data-cat="features" data-title="보스 전리품에서 완성 빌드까지">
-            <img src="../shorts/short2_boss_loot_to_build.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/xVtSSLjuYc0/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">기능</span>보스 전리품에서 완성 빌드까지</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short1_echo_last_stand.mp4" data-poster="../shorts/short1_echo_last_stand.jpg" data-yt="0M5x0CKv9Tw" data-cat="features" data-title="HP 1. 에코가 대신 맞았다">
-            <img src="../shorts/short1_echo_last_stand.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/0M5x0CKv9Tw/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">기능</span>HP 1. 에코가 대신 맞았다</span>
-          </button>
-          <button class="shorts__item" type="button" aria-pressed="false" data-video="../shorts/short3_now_on_ipad.mp4" data-poster="../shorts/short3_now_on_ipad.jpg" data-yt="ROlRSQcb5Q0" data-cat="features" data-title="이제 아이패드에 맞춰 제작">
-            <img src="../shorts/short3_now_on_ipad.jpg" alt="" width="540" height="960" loading="lazy" decoding="async" onerror="this.src='https://i.ytimg.com/vi/ROlRSQcb5Q0/hqdefault.jpg'">
-            <span class="shorts__item-cap"><span class="shorts__item-tag">기능</span>이제 아이패드에 맞춰 제작</span>
-          </button>
+        <div role="group" aria-label="챕터">
+            <button type="button" data-scene><time></time>고유 적과 전설의 고유 적</button>
+            <button type="button" data-scene><time></time>영웅 선택</button>
+            <button type="button" data-scene><time></time>문지기</button>
+            <button type="button" data-scene><time></time>말의 아티팩트</button>
+            <button type="button" data-scene><time></time>영혼의 대장간</button>
+            <button type="button" data-scene><time></time>다섯 수호자</button>
+            <button type="button" data-scene><time></time>챔피언 미렐과 이스라</button>
         </div>
       </div>
     </div>
