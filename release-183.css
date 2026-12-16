@@ -1,0 +1,119 @@
+/* Shared release pages. Use the same gold, ink and pixel type as the game. */
+.release-spotlight, #v1-8-3, .guide-group, .directory h2 {scroll-margin-top:94px}
+.release-spotlight {padding:clamp(54px,7vw,100px) 0;background:radial-gradient(ellipse at 30% 48%,#26172b,transparent 58%),var(--bg-void);border-top:1px solid #554331}
+.release-spotlight .container {max-width:1210px}
+.release-spotlight [hidden], .directory [hidden] {display:none!important}
+.release-bar,.release-picker,.release-links {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.release-bar {justify-content:space-between;margin-bottom:24px}
+.release-bar strong,.release-picker button,.release-copy h2,.release-copy small,.release-links a,.guide-filter button,.guide-entry small,.guide-group summary small,.pet-strip span,.patch-183 h3,.patch-183 .patch-link {font-family:var(--font-pixel);font-weight:400}
+.release-bar strong,.release-copy small {color:var(--gold);font-size:10px;line-height:1.75;letter-spacing:.08em}
+.release-picker {gap:6px}
+.release-picker button,.guide-filter button {background:#151422;border:1px solid #464158;color:#dad6e9;padding:12px 14px;cursor:pointer;font-size:10px;line-height:1.6;min-height:44px}
+.release-picker button:hover,.guide-filter button:hover {border-color:var(--gold)}
+.release-picker button[aria-pressed=true] {border-color:var(--gold);box-shadow:inset 0 -3px var(--gold);background:#30251d;color:var(--gold)}
+.release-panel {display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:clamp(24px,4vw,60px)}
+.release-spotlight:has(.release-picker[hidden]) .release-panel + .release-panel {margin-top:40px}
+.release-panel img,.patch-183 img,.directory img {display:block;width:100%;height:auto;border:1px solid #6c5230}
+.release-panel img {box-shadow:0 12px 28px #0007;outline:1px solid #f1cb6638;outline-offset:4px}
+.release-copy h2 {font-size:clamp(20px,2.1vw,30px);color:var(--text-hi);line-height:1.5;margin:12px 0 16px}
+.release-copy p,.patch-183 p,.guide-entry p {font-size:16px;line-height:1.68;color:#c9c6d9;margin-bottom:10px;overflow-wrap:anywhere}
+.release-links {gap:10px 24px;margin-top:22px}
+.release-links a,.patch-183 .patch-link {color:var(--gold);font-size:10px;line-height:1.9;border-bottom:1px solid #ac872d;padding:5px 0}
+.release-links a:hover,.patch-183 a:hover {color:white}
+.release-spotlight :focus-visible,.directory :focus-visible {outline:2px solid var(--gold);outline-offset:4px}
+#aboutBgTrack {aspect-ratio:1206/2622}
+#aboutBgTrack img {object-fit:contain;image-rendering:auto}
+#beyond .eternal__image {aspect-ratio:2/3;width:min(100%,410px);margin:auto}
+#eternal .eternal__image {aspect-ratio:1672/941}
+#eternal .eternal__grid {align-items:start}
+#words .eternal__grid {grid-template-columns:1fr 1fr}
+.pet-strip {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;align-self:center}
+.pet-strip img {display:block;width:100%;height:auto;aspect-ratio:1;border:2px solid #e8c592;box-shadow:0 6px 12px #0008}
+.pet-strip figure:nth-child(n+4) img {border-color:#e96e5d}
+.pet-strip span {font-size:clamp(7px,.8vw,10px);color:#fff;text-align:center;display:block;margin:10px auto 0}
+.patch-183 img {margin:20px auto}
+.patch-183 h3 {font-size:14px;line-height:1.65;color:var(--gold);margin:26px 0 10px}
+.patch-183 strong,.guide-entry strong {color:#ffdc94}
+.patch-183 .patch-link {display:inline-block;margin:4px 0 14px}
+.guide-filter {display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin:22px 0 12px}
+.guide-filter label {display:grid;gap:5px;color:#d8d5f3;font-size:14px;flex:1 1 124px;min-width:0}
+.guide-filter label:first-child {flex:3 1 250px}
+.guide-filter input,.guide-filter select {min-width:0;width:100%;border:1px solid #595572;background:#0d0d15;color:white;padding:10px;font-size:16px;height:46px;border-radius:0;color-scheme:dark}
+.guide-filter input::placeholder {color:#a7a4be}
+.guide-filter button {height:46px}
+.guide-filter output {flex-basis:100%;font-size:14px;color:#c9c6d9}
+.guide-group {border:1px solid #3c374f;background:#12121f;margin:8px 0}
+.guide-group summary {display:flex;align-items:center;gap:16px;cursor:pointer;padding:14px 18px;font-size:20px;line-height:1.4;color:white;font-weight:600;list-style:none}
+.guide-group summary::-webkit-details-marker {display:none}
+.guide-group summary:hover,.guide-group[open] summary {background:#211c30}
+.guide-group summary:after {content:"+";margin-left:auto;color:var(--gold)}
+.guide-group[open] summary:after {content:"−"}
+.guide-group summary img {width:60px;height:60px}
+.guide-group small {display:block;color:#ffcd75;font-size:9px;line-height:1.7;margin-bottom:4px}
+.guide-cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:#302c41}
+.guide-entry {padding:20px;background:#11111b}
+.guide-entry h4 {font-size:20px;line-height:1.4;color:#fff;margin:3px 0 8px}
+.guide-entry p {margin:0;font-size:15px}
+.guide-entry .drop {margin-top:14px;border-top:1px solid #514045;padding-top:12px}
+.guide-entry[data-family="Champion"] {grid-column:1/-1}
+.guide-entry[data-family="Fabled"] small {color:#d7acff}
+.guide-entry[data-rarity="unwritten"] small,.guide-entry .drop strong {color:#ff9588}
+.guide-entry[data-rarity="divine"] small {color:#ffe8a6}
+.release-screens .asset__img,.release-art .asset__img {aspect-ratio:3/4;background:#080810}
+.release-art .asset__img {aspect-ratio:16/9}
+.release-screens .asset__img img,.release-art .asset__img img,.asset-grid--phone .asset__img img {width:100%;height:100%;object-fit:contain;image-rendering:auto}
+.release-screens .asset__name,.release-art .asset__name,.asset-grid--phone .asset__name {overflow-wrap:anywhere;line-height:1.6}
+.release-art .asset__meta,.release-screens .asset__meta,.asset-grid--phone .asset__meta {gap:8px;flex-wrap:wrap}
+@media (max-width:900px) {
+  .release-panel,#words .eternal__grid {grid-template-columns:1fr}
+  .release-panel {max-width:660px;margin:auto}
+  .release-bar {max-width:660px;margin:0 auto 24px}
+  .release-picker {width:100%}
+  .release-picker button {flex:1 1 0;padding:9px 5px;font-size:9px;overflow-wrap:anywhere}
+  .pet-strip {max-width:470px;margin:auto}
+}
+@media (max-width:560px) {
+  .release-spotlight {padding:40px 0}
+  .release-picker button {font-size:8px}
+  .release-copy h2 {font-size:20px}
+  .guide-filter label:first-child {flex-basis:100%}
+  .guide-group summary {padding:12px;gap:12px;font-size:17px}
+  .guide-group small {font-size:8px}
+  .guide-group summary img {width:46px;height:46px}
+  .guide-entry,.patch-183 {padding:16px}
+  .directory .cdx-h {font-size:14px;line-height:1.6}
+  .guide-filter button {flex:1 0 auto}
+}
+
+.about__dot {padding:0;border:none}
+.climb-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:32px 48px;max-width:1100px;margin:0 auto}
+.climb-grid .eternal__chunk {margin:0}
+.climb-intro {display:grid;gap:24px;align-self:center}
+#eternal .climb-grid .eternal__image {align-self:center}
+@media (max-width:780px) {
+  .climb-grid {grid-template-columns:1fr;gap:24px}
+}
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior:auto}
+}
+.footer__links {flex-wrap:wrap;justify-content:center;max-width:100%;row-gap:12px}
+.footer__inner,.footer__lang,.footer__copy {min-width:0;max-width:100%}
+.asset .asset__name {white-space:normal;overflow-wrap:anywhere;flex-basis:100%}
+.asset .asset__meta {flex-wrap:wrap;gap:8px;align-content:space-between;flex-grow:1}
+@media (max-width:540px) {
+  .cdx-set__head {flex-direction:column;align-items:flex-start;gap:6px}
+  .cdx-set__meta {white-space:normal;line-height:1.75}
+  .cdx-class__name {font-size:9px;overflow-wrap:anywhere}
+  .cdx-class__head {gap:10px;padding-left:9px}
+  .footer__inner {display:flex;flex-direction:column}
+  .footer__links {gap:12px 16px}
+}
+.nav .nav__logo-icon {width:36px;height:36px;image-rendering:auto;outline:1px solid #785632;outline-offset:1px}
+.nav__logo {gap:12px}
+.nav__logo small,.footer__links a,.footer__lang a,.footer__copy {color:#aaa6bb}
+.asset-grid .asset:has(img[src*="_portrait."]) .asset__img {aspect-ratio:1/1}
+.asset-grid.release-assets .asset__img img {object-fit:contain}
+.asset-grid.release-assets .asset:has(img[src*="intro_"]) .asset__img {aspect-ratio:2/3}
+@media (max-width:600px){
+ .nav .nav__logo-icon {width:32px;height:32px}
+}
