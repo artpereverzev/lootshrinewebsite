@@ -5,7 +5,7 @@ Website:    https://lootshrine.com
 Press page: https://lootshrine.com/press/
 App Store:  https://apps.apple.com/us/app/lootshrine/id6757924460
 Contact:    support@lootshrine.com (goes straight to the developer)
-Updated:    November 2026 (version 1.8.0)
+Updated:    16 December 2026 · 1.8.3 submitted for review · 1.8.2 available
 
 ONE-LINER
 ---------
@@ -31,7 +31,7 @@ Languages:     17 — English, French, German, Indonesian, Italian, Japanese,
                Korean, Polish, Portuguese (Brazil), Russian, Simplified
                Chinese, Spanish, Thai, Traditional Chinese, Turkish,
                Ukrainian, Vietnamese
-Game Center:   Global and per-class leaderboards · 250+ achievements in game
+Game Center:   Global and per-class leaderboards · 419 in-game achievements (1.8.3)
 Offline:       Full offline play · iCloud save sync via CloudKit
 Rating:        App Store 12+ (fantasy violence)
 Release:       Available now
@@ -53,12 +53,10 @@ the shrine for permanent run-long gains. Climb the 100-floor Adventure toward
 the Origin and twenty more floors beyond it, or unlock the endless Eternal
 Climb and draft your own difficulty: every two floors the shrine offers three
 permanent curses, and another player's hero can climb at your side as an Echo.
-Sixteen heroes, more than 200 enemies and 38 item sets in the base game, a
-permanent Word to compose, full offline play — and one purchase unlocks
-everything beyond floor 10. Two optional paid expansions add more:
-Kalzania: The Unspent Year, a 50-floor campaign with four heroes, and
-Morrowmarch, a 100-floor Journey across a world on the backs of walking
-titans, with six.
+In the 1.8.3 update, hunt twelve Champions, inscribe Words and summon
+companions. The game has 27 heroes and 120 sets across the base game and its
+two optional expansions. Kalzania adds a 50-floor campaign with four heroes.
+Morrowmarch adds a 100-floor Journey across the backs of walking titans.
 
 KEY FEATURES
 ------------
@@ -75,7 +73,7 @@ KEY FEATURES
   layout on iPad, in portrait and landscape
 - Free to try, one-time unlock: no subscriptions, no loot boxes, no ads
 - 17 languages · full offline play · iCloud save sync
-- Game Center leaderboards, 250+ achievements, Ghost Challenges and the
+- Game Center leaderboards, 419 in-game achievements (1.8.3), Ghost Challenges and the
   Hall of the Fallen
 
 KALZANIA: THE UNSPENT YEAR (DLC 1, paid, needs the full game)
@@ -95,6 +93,12 @@ ones. In the game: Main Menu → ADD-ONS.
 
 RECENT UPDATES
 --------------
+1.8.3 — The Tower Hunt (submitted for review)
+        144 named enemies, Unwritten gear, the Word Scriptorium, six new
+        companions, eight seasonal Expeditions and Community Builds.
+        https://lootshrine.com/news/#v1-8-3
+1.8.2 — The Four Riders, 25 Wardens, four Expeditions and Hard Mode for DLC
+1.8.1 — Morrowmarch fixes, Seals and Refrains, and performance improvements
 1.8.0 — Morrowmarch, the second expansion; the Honeywood, a free Expedition;
         a second Ultimate for Ascended heroes
 1.7.5 — Expeditions: eight worlds behind doors in the tower wall; Adventure+;
@@ -109,24 +113,25 @@ Full patch notes: https://lootshrine.com/news/
 
 GAMEPLAY VIDEO
 --------------
-Shorts recorded in the game: https://lootshrine.com/#gameplay
-  https://www.youtube.com/shorts/IpvV3IVC_fE  (floor 1 to 100 in 40 seconds)
-  https://www.youtube.com/shorts/YSeIzVAYpEA  (all ten Adventure bosses)
-  https://www.youtube.com/shorts/FhCQALgFd-w  (the ten regions of Kalzania)
-  https://www.youtube.com/shorts/-X6DEjBPaho  (King Corvain)
+Watch LootShrine 1.8.3 with chapter selection at https://lootshrine.com/#gameplay
+Download the English MP4 files at https://lootshrine.com/press/
+  iPhone         https://lootshrine.com/gameplay/183/en/iphone.mp4
+  iPad           https://lootshrine.com/gameplay/183/en/ipad.mp4
+  Duo folded     https://lootshrine.com/gameplay/183/en/outer.mp4
+  Duo unfolded   https://lootshrine.com/gameplay/183/en/inner.mp4
 
 WHAT'S IN THIS KIT
 ------------------
-screenshots/iphone/  9 iPhone screenshots, App Store set (1206 × 2622)
-screenshots/ipad/    6 iPad screenshots (App Store set, 2064 × 2752)
-key_art/             main menu, Beyond the Origin, the Author's Word,
-                     Eternal Climb
+screenshots/iphone/  10 English iPhone screenshots, App Store set (1206 × 2622)
+screenshots/ipad/    10 English iPad screenshots (App Store set, 2064 × 2752)
+key_art/             main menu, Beyond the Origin, Word Scriptorium,
+                     Eternal Climb, The Tower Hunt and Wintertide
 kalzania/            four intro slides and King Corvain's throne room
 morrowmarch/         key art, the masters, the world map, five in-game
                      screenshots (1320 × 2718)
 portraits/           24 hero portraits (the hidden heroes stay hidden)
 intros/              24 hero intro artworks (1024 × 1536)
-icons/               app icon at 180, 192 and 310 px
+icons/               app icon at 180, 192, 310 and 1024 px
 
 Everything here may be used in coverage of LootShrine. Please keep pixel art
 at its native resolution (scale by whole numbers, nearest-neighbour).
