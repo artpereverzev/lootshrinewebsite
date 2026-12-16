@@ -1689,18 +1689,23 @@ body::after {
   background: radial-gradient(ellipse at center, #261c37, #0c0a14 74%);
   border: 1px solid #393147;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   padding: 12px;
 }
 .game-film video {
   display: block;
-  width: auto;
+  /* Reserve the full frame before the poster or video metadata arrives. */
+  --film-aspect: 6 / 13;
+  width: 100%;
+  max-width: calc(min(660px, 76vh) * var(--film-aspect));
   height: auto;
-  max-width: 100%;
-  max-height: min(660px, 76vh);
+  aspect-ratio: var(--film-aspect);
+  object-fit: contain;
   background: #000;
   box-shadow: 0 0 0 1px #605138;
 }
+.game-film video[width="960"] { --film-aspect: 3 / 4; }
 .game-film__formats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0,1fr));
@@ -1738,6 +1743,8 @@ body::after {
   padding-block: 13px;
 }
 .game-film time {
+  flex: none;
+  white-space: nowrap;
   color: #a49bb7;
   font: 10px/1.6 var(--font-pixel);
 }
